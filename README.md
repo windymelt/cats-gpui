@@ -27,3 +27,7 @@ object Counter extends GpuiApp:
 sbt 'examples/runMain catsgpui.examples.Counter'
 sbt 'examples/runMain catsgpui.examples.SortApp'
 ```
+
+## License
+
+Apache-2.0, the same as kyo-gpui. See [LICENSE](LICENSE).
